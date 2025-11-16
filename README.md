@@ -112,6 +112,8 @@ flowchart TD
 ```
 
 ## ✨ Autor
+```
 Fabian Andrade
 💻 Fullstack Developer – JavaScript, Angular, NestJS
 📌 GitHub: https://github.com/FabianAndrade14
+```
